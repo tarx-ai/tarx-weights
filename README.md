@@ -1,33 +1,48 @@
 # tarx-weights
 
-**Weights policy beachhead for TARX-OS**
+**Weights policy beachhead for TARX-OS**  
+Zero lock-in. Mission-critical open tech for Enterprise & Government.
 
-## Thesis
+## Policy Matrix (Source of Truth)
 
-| Class | Policy |
-|-------|--------|
-| **Enterprise / Government** | Open path — zero lock-in; self-healing capacity for private deploys |
-| **Human / local** | Closed and user-controlled |
-| **Supercomputer routing** | Private product surface — not in public weights docs |
+| Class                        | Policy                                      | Self-healing | Notes |
+|-----------------------------|---------------------------------------------|--------------|-------|
+| **Enterprise / Government** | **OPEN**                                    | Yes (private deploys) | Zero lock-in path |
+| **Human / local / personal**| **CLOSED** & fully user-controlled          | N/A          | Never open |
+| **Supercomputer routing**   | Private product surface                     | —            | Not in this repo |
+| **Training data / keys**    | Never public                                | —            | — |
 
 ## What this repo is
-
-Public documentation and schemas for weights **policy**, packaging notes, and builder guidance.
+- Public documentation, policy matrix, schemas, and builder guidance for weights.
+- The contract surface that enterprises and AI builders can trust and extend.
 
 ## What this repo is not
+- A dump of models, weights files, or keys
+- A claim of official NVIDIA partnership (early NIM architectural influence only)
+- Bridge, cognitive engine, memory store, or routing implementation
+- Daemon / internal ops language
 
-- A dump of private models or keys  
-- A claim of official NVIDIA partnership (NIM = architectural **influence** only)  
-- Daemon / internal ops language  
+## Quick start for builders
+```bash
+# Policy + schemas only — no private artifacts
+git clone https://github.com/tarx-ai/tarx-weights
+# Point your runtime at open Enterprise/Gov weights path
+# Human/local weights stay under user control
+```
 
-## Related
+## Anti-claims (read carefully)
+- No official Palantir or NVIDIA partnership.
+- No live Apollo API.
+- No exposure of private Supercomputer routing or human weights.
+- Complementary open layer only.
 
-- `tarx-os` — runtime  
-- `tarx-mcp` — MCP tether  
-- `tarx-palantir` / `tarx-palantir-connector` — enterprise beachhead  
-- `tarx-hardware` — TARX on Machines  
+## Related public beachheads
+- [tarx-palantir](https://github.com/tarx-ai/tarx-palantir)
+- [tarx-palantir-connector](https://github.com/tarx-ai/tarx-palantir-connector)
+- [tarx-cli](https://github.com/tarx-ai/tarx-cli)
 
 ## License
+Apache-2.0 for all public policy and schema materials.
 
-Apache-2.0 for public policy docs when published under tarx-ai.
-
+---
+*Open the contracts. Keep the control plane closed.*
